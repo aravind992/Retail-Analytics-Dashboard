@@ -98,7 +98,7 @@ Key metrics and logic developed in MySQL include:
 ### Steps
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/YOUR-USERNAME/Retail-Analytics-Dashboard.git
+   git clone https://github.com/aravind992/Retail-Analytics-Dashboard.git
    ```
 2. **Setup the Database:**
    - Open MySQL Workbench.
